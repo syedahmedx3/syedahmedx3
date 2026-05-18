@@ -1,30 +1,164 @@
-# 🚀 Syed Ahmed | Full-Stack Developer
+# Syed Ahmed Mohi Uddin Hasan
 
-[cite_start]Full-Stack Developer and Oracle OCI Certified professional with 3+ years of experience in enterprise logic and high-performance interfaces. [cite: 5]
+### Frontend / Full-Stack Engineer → Enterprise Systems • Headless Architecture • GCC Ready
 
-### 🏗️ Professional Focus
+I build modern frontend systems that sit on top of complex enterprise backends.
 
-- [cite_start]**ERP Ecosystems:** Expert in building custom HR portals and CRM systems with deep expertise in Odoo API orchestration. [cite: 6, 30]
-- [cite_start]**Performance Engineering:** Specializing in cinematic UI with GSAP and achieving 100/100 Lighthouse scores. [cite: 35, 37]
-- [cite_start]**Globalized UI:** Extensive experience in RTL (Arabic) optimization and mobile-first responsiveness for the KSA market. [cite: 6, 16]
+My focus is creating **high-performance interfaces** that integrate with legacy ERP systems, modern databases, and cloud infrastructure — without compromising speed, scalability, or UX.
 
-### 🛠️ Tech Stack
-
-- [cite_start]**Frontend:** React.js, Next.js, TypeScript, GSAP (Animations). [cite: 42, 44]
-- [cite_start]**Backend & Data:** Node.js, SQL, PostgreSQL, Supabase, Odoo XML-RPC. [cite: 31, 43]
-- [cite_start]**Infrastructure:** Oracle Cloud Infrastructure (OCI). [cite: 46]
-
-### 📂 Featured Projects
-
-- [cite_start]**Odoo HR Portal:** A headless HRMS bridging Odoo backends with React for real-time attendance and leave management. [cite: 12, 31]
-- [cite_start]**Enterprise CRM:** Scalable dashboard with RBAC and real-time synchronization via Supabase. [cite: 14, 33]
-
-### 📜 Certifications
-
-- [cite_start]**Oracle:** Cloud Infrastructure (OCI) Certified. [cite: 46]
-- [cite_start]**Harvard:** CS50 Web Programming. [cite: 46]
-- [cite_start]**HackerRank:** Advanced SQL & React. [cite: 47]
+Currently based in **Al Khobar, Saudi Arabia 🇸🇦**, I specialize in building products tailored for the **KSA/GCC market**, including **RTL Arabic optimization**, enterprise dashboards, and cloud-ready architectures.
 
 ---
 
-📫 **Connect with me:** [syedahmedx3@gmail.com](mailto:syedahmedx3@gmail.com) | [cite_start][LinkedIn](https://www.linkedin.com/in/syedahmedhasanx3) [cite: 2]
+## What I Actually Build
+
+### Headless ERP Architecture
+Designed a **headless HR platform** where **Odoo handles core business logic + centralized data storage**, while React powers a modern frontend experience.
+
+This architecture enabled:
+
+- Real-time attendance tracking  
+- Leave workflows  
+- Approval systems  
+- Better frontend flexibility than traditional Odoo templates  
+- Scalable separation between business logic and UI layer  
+
+---
+
+### Odoo XML-RPC / API Integration
+Built custom bridges between frontend systems and ERP infrastructure using:
+
+- Odoo XML-RPC
+- REST APIs
+- PostgreSQL
+- Real-time synchronization workflows
+
+This allowed enterprise teams to interact with legacy systems through modern interfaces without rebuilding backend infrastructure.
+
+---
+
+### Enterprise CRM Systems
+Built full-stack CRM platforms using:
+
+- React
+- TypeScript
+- Supabase
+- PostgreSQL
+
+Delivered:
+
+- Real-time lead tracking
+- Sales pipeline visibility
+- Role-based access control
+- Session security
+- High concurrency relational workflows
+
+---
+
+### Arabic RTL Optimization (KSA Market)
+Built production applications specifically optimized for Saudi users:
+
+- Full RTL layouts
+- Arabic responsiveness
+- Mobile-first optimization
+- Localization-focused UI architecture
+
+This is especially valuable for GCC companies modernizing internal systems.
+
+---
+
+## Engineering Impact
+
+✔ Increased production page load speed by **25%** through:
+
+- Asset optimization  
+- Image compression  
+- Better component architecture  
+- Efficient rendering strategies  
+
+---
+
+✔ Built frontend systems targeting **100/100 Lighthouse scores**
+
+Focused on:
+
+- Performance  
+- Accessibility  
+- SEO  
+- Best practices  
+
+---
+
+✔ Resolved **50+ UI/UX issues** across production environments
+
+Improved usability across:
+
+- Browsers  
+- Devices  
+- Responsive breakpoints  
+
+---
+
+✔ Migrated legacy logic into unified PostgreSQL architecture
+
+Improved maintainability and reduced operational complexity.
+
+---
+
+# Architecture Stack
+
+| Layer | Technologies |
+|--------|---------------|
+| Frontend | React, Next.js, TypeScript, JavaScript ES6+, Tailwind CSS |
+| Backend | Node.js, NestJS, PostgreSQL |
+| Integrations | Odoo XML-RPC, REST APIs, Supabase Auth |
+| Database | PostgreSQL, Supabase |
+| Infrastructure | Oracle OCI, Cloud Deployments |
+| Performance | Lighthouse Optimization, Core Web Vitals |
+| UI Engineering | GSAP, Responsive Design, RTL Arabic Interfaces |
+| Workflow | Git, GitHub, Agile Development |
+
+---
+
+## Current Focus
+
+I’m currently focused on solving problems in:
+
+- Enterprise modernization  
+- Headless ERP systems  
+- GCC digital transformation  
+- Arabic-first product engineering  
+- Cloud-native infrastructure  
+- High-performance frontend architecture  
+
+---
+
+## Certifications
+
+- Oracle Cloud Infrastructure (OCI) Certified  
+- Harvard CS50 Web Programming  
+- Cisco Cybersecurity  
+- HackerRank SQL (Advanced)  
+- HackerRank Frontend Developer (React)  
+
+---
+
+## Engineering Philosophy
+
+> Great frontend engineering is not about pretty interfaces.
+
+It’s about designing systems that can communicate with complex backend architecture while maintaining performance, scalability, and exceptional UX.
+
+I enjoy working where:
+
+**legacy systems + modern interfaces + business complexity** intersect.
+
+---
+
+## Let's Build
+
+LinkedIn → https://www.linkedin.com/in/syedahmedhasanx3
+
+Portfolio → https://syedahmedx3.github.io/Portfolio/
+
+Email → syedahmedx3@gmail.com

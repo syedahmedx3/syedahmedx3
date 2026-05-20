@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12&height=140&section=header&text=SYED%20AHMED&fontSize=42&fontColor=E6EDF3&fontAlignY=55&desc=Full-Stack%20Developer%20%E2%80%A2%20Odoo%20Architect%20%E2%80%A2%20UI%2FUX%20Performance%20Engineer&descSize=13&descAlignY=80&descColor=8B949E&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12&height=140&section=header&text=SYED%20AHMED%20MOHI%20UDDIN%20HASAN&fontSize=42&fontColor=E6EDF3&fontAlignY=55&desc=Full-Stack%20Developer%20%E2%80%A2%20Odoo%20Ecosystem%20Architect%20%E2%80%A2%20UI%2FUX%20Performance%20Engineer&descSize=13&descAlignY=80&descColor=8B949E&animation=fadeIn" width="100%"/>
 
 <br/>
 

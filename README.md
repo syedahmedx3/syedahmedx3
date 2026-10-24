@@ -62,4 +62,4 @@ CRM tenant access follows this authentication and data boundary:
 
 ## 07 / Connect
 
-[LinkedIn](https://www.linkedin.com/in/syedahmedhasanx3) · [Portfolio](https://syedahmed.vercel.app) · [Email](mailto:syedahmedx3@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/syedahmedx3) · [Portfolio](https://syedahmed.vercel.app) · [Email](mailto:syedahmedx3@gmail.com)

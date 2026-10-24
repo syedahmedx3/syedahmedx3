@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 670" role="img" aria-labelledby="title desc">
+  <title id="title">Syed Ahmed Mohi Uddin Hasan — Full-Stack Software Engineer</title>
+  <desc id="desc">Engineering profile focused on React and TypeScript, secure multi-tenant SaaS with PostgreSQL and Supabase, Odoo XML-RPC integrations, enterprise systems, and performance engineering.</desc>
+  <rect width="600" height="670" fill="#1d1d1f"/>
+  <path d="M0 74h600M0 590h600" stroke="#48484a" stroke-width="1"/>
+  <rect x="40" y="34" width="4" height="34" rx="2" fill="#2997ff"/>
+  <text x="58" y="57" fill="#cccccc" font-family="system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="1.5">ENGINEERING SYSTEMS THAT SCALE</text>
+  <text x="40" y="119" fill="#ffffff" font-family="system-ui, sans-serif" font-size="28" font-weight="700">Syed Ahmed Mohi Uddin</text>
+  <text x="40" y="153" fill="#ffffff" font-family="system-ui, sans-serif" font-size="28" font-weight="700">Hasan</text>
+  <text x="40" y="190" fill="#2997ff" font-family="system-ui, sans-serif" font-size="21" font-weight="600">Full-Stack Software Engineer</text>
+  <text x="40" y="226" fill="#cccccc" font-family="system-ui, sans-serif" font-size="18">React / TypeScript · PostgreSQL / Supabase</text>
+  <text x="40" y="254" fill="#cccccc" font-family="system-ui, sans-serif" font-size="18">Secure multi-tenant SaaS · Odoo ERP / XML-RPC</text>
+  <text x="40" y="282" fill="#cccccc" font-family="system-ui, sans-serif" font-size="18">Enterprise integration · Performance engineering</text>
+
+  <text x="40" y="336" fill="#2997ff" font-family="system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">SYSTEM BOUNDARIES · DATA FLOW</text>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="600" text-anchor="middle">
+    <rect x="40" y="358" width="520" height="58" rx="7" fill="#272729" stroke="#48484a"/>
+    <text x="300" y="394" fill="#ffffff">React / TypeScript interface</text>
+    <path d="M300 416v24" stroke="#2997ff" stroke-width="2.5"/><path d="m293 433 7 9 7-9" fill="none" stroke="#2997ff" stroke-width="2.5"/>
+    <rect x="40" y="444" width="520" height="58" rx="7" fill="#272729" stroke="#2997ff" stroke-width="1.5"/>
+    <text x="300" y="480" fill="#ffffff">JWT · RBAC · PostgreSQL RLS</text>
+    <path d="M300 502v24M300 526H168v17M300 526h132v17" fill="none" stroke="#2997ff" stroke-width="2.5"/>
+    <path d="m161 536 7 9 7-9m257 0 7 9 7-9" fill="none" stroke="#2997ff" stroke-width="2.5"/>
+    <rect x="40" y="551" width="256" height="58" rx="7" fill="#272729" stroke="#48484a"/>
+    <text x="168" y="587" fill="#ffffff" font-size="17">PostgreSQL / Supabase</text>
+    <rect x="304" y="551" width="256" height="58" rx="7" fill="#272729" stroke="#48484a"/>
+    <text x="432" y="587" fill="#ffffff">Odoo · XML-RPC</text>
+  </g>
+</svg>

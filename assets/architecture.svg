@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-labelledby="title desc">
+  <title id="title">CRM authentication and tenant isolation</title>
+  <desc id="desc">An authenticated user signs in through Supabase Auth. A JWT scopes access to PostgreSQL, where Row-Level Security protects tenant-isolated data.</desc>
+  <rect width="600" height="760" fill="#1d1d1f"/>
+  <text x="40" y="48" fill="#2997ff" font-family="system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">CRM · AUTHENTICATION AND DATA BOUNDARY</text>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="48" y="82" width="504" height="88" rx="8" fill="#272729" stroke="#48484a"/>
+    <text x="300" y="135" fill="#ffffff" font-size="25" font-weight="600">Authenticated user</text>
+
+    <path d="M300 170v33" stroke="#2997ff" stroke-width="3"/><path d="m292 196 8 11 8-11" fill="none" stroke="#2997ff" stroke-width="3"/>
+    <rect x="48" y="210" width="504" height="88" rx="8" fill="#272729" stroke="#48484a"/>
+    <text x="300" y="263" fill="#ffffff" font-size="25" font-weight="600">Supabase Auth</text>
+
+    <path d="M300 298v33" stroke="#2997ff" stroke-width="3"/><path d="m292 324 8 11 8-11" fill="none" stroke="#2997ff" stroke-width="3"/>
+    <rect x="48" y="338" width="504" height="88" rx="8" fill="#272729" stroke="#48484a"/>
+    <text x="300" y="391" fill="#ffffff" font-size="25" font-weight="600">JWT-scoped request</text>
+
+    <path d="M300 426v33" stroke="#2997ff" stroke-width="3"/><path d="m292 452 8 11 8-11" fill="none" stroke="#2997ff" stroke-width="3"/>
+    <rect x="48" y="466" width="504" height="100" rx="8" fill="#272729" stroke="#2997ff" stroke-width="2"/>
+    <text x="300" y="507" fill="#ffffff" font-size="23" font-weight="600">PostgreSQL</text>
+    <text x="300" y="539" fill="#cccccc" font-size="20">Row-Level Security · RBAC</text>
+
+    <path d="M300 566v33" stroke="#2997ff" stroke-width="3"/><path d="m292 592 8 11 8-11" fill="none" stroke="#2997ff" stroke-width="3"/>
+    <rect x="48" y="606" width="504" height="88" rx="8" fill="#272729" stroke="#2997ff" stroke-width="2"/>
+    <text x="300" y="659" fill="#ffffff" font-size="24" font-weight="600">Tenant-isolated data</text>
+  </g>
+</svg>
